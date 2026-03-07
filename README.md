@@ -1,11 +1,11 @@
-# service-worker-pwa
+# pwa-service-worker
 
 An agent skill for implementing, debugging, and optimizing Progressive Web Apps in **Next.js App Router** with service workers, push notifications, offline support, and caching strategies.
 
 ## Install
 
 ```bash
-npx skills add juanmorales/skills-pwa-service-worker
+npx skills add Juanmorales1810/pwa-service-worker
 ```
 
 ## What this skill covers
